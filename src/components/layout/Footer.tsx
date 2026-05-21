@@ -26,8 +26,8 @@ export function Footer() {
               <Image
                 src="/logo.png"
                 alt=""
-                width={48}
-                height={48}
+                width={120}
+                height={120}
                 style={LOGO_MASK_STYLE}
               />
               <span className="font-display text-xl font-extrabold leading-none tracking-tight text-white">

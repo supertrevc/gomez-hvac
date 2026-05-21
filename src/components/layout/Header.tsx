@@ -29,8 +29,8 @@ export function Header() {
           <Image
             src="/logo.png"
             alt=""
-            width={48}
-            height={48}
+            width={120}
+            height={120}
             style={LOGO_MASK_STYLE}
             priority
           />

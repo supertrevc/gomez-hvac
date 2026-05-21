@@ -1,7 +1,8 @@
+import Image from "next/image";
 import { Phone } from "lucide-react";
-import { Logo } from "@/components/ui/Logo";
 import { Button } from "@/components/ui/Button";
 import { FireWaterDivider } from "@/components/ui/FireWaterDivider";
+import { LOGO_MASK_STYLE } from "@/components/ui/Logo";
 import { BUSINESS } from "@/lib/constants";
 
 export function Hero() {
@@ -60,7 +61,15 @@ export function Hero() {
       <div className="container-tight relative flex flex-1 items-center py-28 md:py-32">
         <div className="flex w-full flex-col items-start gap-7 md:gap-9">
           <div className="hidden md:block">
-            <Logo size="xl" priority />
+            <Image
+              src="/logo.png"
+              alt="Insane Air AZ — fire and water yin-yang logo"
+              width={1000}
+              height={1000}
+              style={LOGO_MASK_STYLE}
+              priority
+              className="h-auto max-w-full"
+            />
           </div>
 
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-fire-yellow md:text-sm">
