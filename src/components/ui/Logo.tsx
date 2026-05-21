@@ -24,20 +24,8 @@ const sizeMap: Record<LogoSize, { box: string; px: number }> = {
 };
 
 /**
- * Radial mask that crops the logo PNG to just the inner fire/water disk.
- * Anything outside ~42% radius fades to transparent so the surrounding
- * dark page background (bg-ink in heros) blends in cleanly. Tweak the
- * stop values here if the crop needs adjustment.
- */
-export const LOGO_MASK_STYLE = {
-  maskImage: "radial-gradient(circle, black 38%, transparent 42%)",
-  WebkitMaskImage: "radial-gradient(circle, black 38%, transparent 42%)",
-} as const;
-
-/**
- * Insane Air AZ logo. The source PNG includes a black background field;
- * we apply a radial mask to crop tightly to the inner disc and let the
- * page background show through outside the disc.
+ * Insane Air AZ logo. The source PNG is a clean transparent-background
+ * circular image, displayed directly at the requested size.
  */
 export function Logo({
   size = "md",
@@ -65,7 +53,6 @@ export function Logo({
           priority={priority}
           sizes={`${px}px`}
           className="h-full w-full object-contain"
-          style={LOGO_MASK_STYLE}
         />
       </span>
       {showWordmark && (

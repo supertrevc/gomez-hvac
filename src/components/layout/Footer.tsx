@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, MapPin } from "lucide-react";
-import { LOGO_MASK_STYLE } from "@/components/ui/Logo";
 import { FireWaterDivider } from "@/components/ui/FireWaterDivider";
 import { BUSINESS, SERVICES } from "@/lib/constants";
 
@@ -23,13 +22,7 @@ export function Footer() {
           {/* Brand */}
           <div className="flex flex-col gap-5">
             <div className="flex items-center gap-3">
-              <Image
-                src="/logo.png"
-                alt=""
-                width={120}
-                height={120}
-                style={LOGO_MASK_STYLE}
-              />
+              <Image src="/logo.png" alt="" width={64} height={64} />
               <span className="font-display text-xl font-extrabold leading-none tracking-tight text-white">
                 Insane Air <span className="text-fire-500">AZ</span>
               </span>

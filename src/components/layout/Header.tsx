@@ -1,6 +1,6 @@
 import Image from "next/image";
+import { Phone } from "lucide-react";
 import { MobileMenu } from "./MobileMenu";
-import { LOGO_MASK_STYLE } from "@/components/ui/Logo";
 import { BUSINESS } from "@/lib/constants";
 
 const navLinks = [
@@ -29,9 +29,8 @@ export function Header() {
           <Image
             src="/logo.png"
             alt=""
-            width={120}
-            height={120}
-            style={LOGO_MASK_STYLE}
+            width={48}
+            height={48}
             priority
           />
           <span className="font-display text-xl font-extrabold tracking-tight text-white">
@@ -59,7 +58,7 @@ export function Header() {
             aria-label={`Call Insane Air AZ at ${BUSINESS.phone}`}
             className="flex items-center gap-2 text-sm font-medium text-white hover:text-fire-400 transition-colors"
           >
-            <span aria-hidden="true">📞</span>
+            <Phone className="h-4 w-4 text-white" aria-hidden="true" />
             {BUSINESS.phone}
           </a>
           <a

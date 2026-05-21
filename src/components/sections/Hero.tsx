@@ -2,7 +2,6 @@ import Image from "next/image";
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { FireWaterDivider } from "@/components/ui/FireWaterDivider";
-import { LOGO_MASK_STYLE } from "@/components/ui/Logo";
 import { BUSINESS } from "@/lib/constants";
 
 export function Hero() {
@@ -58,25 +57,26 @@ export function Hero() {
         ))}
       </div>
 
-      <div className="container-tight relative flex flex-1 items-center py-28 md:py-32">
-        <div className="flex w-full flex-col items-start gap-7 md:gap-9">
-          <div className="hidden md:block">
-            <Image
-              src="/logo.png"
-              alt="Insane Air AZ — fire and water yin-yang logo"
-              width={1000}
-              height={1000}
-              style={LOGO_MASK_STYLE}
-              priority
-              className="h-auto max-w-full"
-            />
-          </div>
+      <div className="container-tight relative grid flex-1 items-center gap-8 py-12 md:grid-cols-[260px_1fr] md:gap-16 md:py-16">
+        {/* Left column: logo (desktop only) */}
+        <div className="relative hidden h-[260px] w-[260px] md:block">
+          <Image
+            src="/logo.png"
+            alt="Insane Air AZ — fire and water yin-yang logo"
+            fill
+            priority
+            sizes="260px"
+            className="object-contain"
+          />
+        </div>
 
+        {/* Right column: text content */}
+        <div className="flex flex-col gap-6">
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-fire-yellow md:text-sm">
             Phoenix Metro HVAC &amp; Refrigeration — Family-Owned Since {BUSINESS.founded}
           </p>
 
-          <h1 className="max-w-4xl text-balance font-display text-5xl font-extrabold leading-[1.05] tracking-tight text-white md:text-7xl">
+          <h1 className="max-w-4xl text-balance font-display text-5xl font-extrabold leading-[1.05] tracking-tight text-white md:text-6xl lg:text-7xl">
             When the Valley hits 115°, we&apos;re the{" "}
             <span className="text-fire-500">call</span> you make.
           </h1>
