@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import { LOGO_MASK_STYLE } from "@/components/ui/Logo";
 import { BUSINESS } from "@/lib/constants";
 import { track } from "@/lib/analytics";
 
@@ -69,7 +70,13 @@ export function MobileMenu({ navLinks }: MobileMenuProps) {
         >
           <div className="flex h-20 items-center justify-between border-b border-white/10 px-6">
             <div className="flex items-center gap-3">
-              <Image src="/logo.png" alt="" width={40} height={40} />
+              <Image
+                src="/logo.png"
+                alt=""
+                width={40}
+                height={40}
+                style={LOGO_MASK_STYLE}
+              />
               <span className="font-display text-xl font-extrabold tracking-tight text-white">
                 Insane Air <span className="text-fire-500">AZ</span>
               </span>

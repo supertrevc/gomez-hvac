@@ -44,7 +44,7 @@ export function FinalCTA() {
               <Phone className="h-5 w-5" aria-hidden="true" />
               Call {BUSINESS.phone}
             </Button>
-            <Button href="/contact" variant="water-outline-dark" size="xl">
+            <Button href="#contact" variant="water-outline-dark" size="xl">
               Request a Quote Online
             </Button>
           </div>

@@ -1,8 +1,16 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Phone, Mail, MapPin } from "lucide-react";
+import { LOGO_MASK_STYLE } from "@/components/ui/Logo";
 import { FireWaterDivider } from "@/components/ui/FireWaterDivider";
-import { BUSINESS, NAV_LINKS, SERVICES } from "@/lib/constants";
+import { BUSINESS, SERVICES } from "@/lib/constants";
+
+const COMPANY_LINKS = [
+  { href: "#services", label: "Services" },
+  { href: "#about", label: "About" },
+  { href: "#service-area", label: "Service Area" },
+  { href: "#contact", label: "Contact" },
+];
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -15,7 +23,13 @@ export function Footer() {
           {/* Brand */}
           <div className="flex flex-col gap-5">
             <div className="flex items-center gap-3">
-              <Image src="/logo.png" alt="" width={48} height={48} />
+              <Image
+                src="/logo.png"
+                alt=""
+                width={48}
+                height={48}
+                style={LOGO_MASK_STYLE}
+              />
               <span className="font-display text-xl font-extrabold leading-none tracking-tight text-white">
                 Insane Air <span className="text-fire-500">AZ</span>
               </span>
@@ -77,14 +91,14 @@ export function Footer() {
               Company
             </h2>
             <ul className="space-y-2.5 text-sm">
-              {NAV_LINKS.filter((l) => l.href !== "/").map((link) => (
+              {COMPANY_LINKS.map((link) => (
                 <li key={link.href}>
-                  <Link
+                  <a
                     href={link.href}
                     className="text-on-dark-2 transition-colors hover:text-fire-yellow"
                   >
                     {link.label}
-                  </Link>
+                  </a>
                 </li>
               ))}
               <li>

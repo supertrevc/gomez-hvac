@@ -11,11 +11,7 @@ interface LogoProps {
   withLink?: boolean;
   className?: string;
   priority?: boolean;
-  /**
-   * Skip the dark circular "spotlight" frame around the image.
-   * Use when the source logo already has its own black background
-   * (avoids a double-ring effect at small sizes like the header).
-   */
+  /** Deprecated — kept for API compatibility. Mask now always applied. */
   bare?: boolean;
 }
 
@@ -28,10 +24,20 @@ const sizeMap: Record<LogoSize, { box: string; px: number }> = {
 };
 
 /**
- * Insane Air AZ logo. The image file (`/logo.png`) is a tight square crop
- * of the fire/water disk on its own black background. By default we render
- * it inside a soft circular spotlight with a faint fire+water shadow.
- * Pass `bare` to omit the spotlight for small inline uses like the header.
+ * Radial mask that crops the logo PNG to just the inner fire/water disk.
+ * Anything outside ~42% radius fades to transparent so the surrounding
+ * dark page background (bg-ink in heros) blends in cleanly. Tweak the
+ * stop values here if the crop needs adjustment.
+ */
+export const LOGO_MASK_STYLE = {
+  maskImage: "radial-gradient(circle, black 38%, transparent 42%)",
+  WebkitMaskImage: "radial-gradient(circle, black 38%, transparent 42%)",
+} as const;
+
+/**
+ * Insane Air AZ logo. The source PNG includes a black background field;
+ * we apply a radial mask to crop tightly to the inner disc and let the
+ * page background show through outside the disc.
  */
 export function Logo({
   size = "md",
@@ -40,34 +46,27 @@ export function Logo({
   withLink = false,
   className,
   priority = false,
-  bare = false,
 }: LogoProps) {
   const { box, px } = sizeMap[size];
-
-  const image = (
-    <Image
-      src="/logo.png"
-      alt={showWordmark ? "" : "Insane Air AZ — fire and water yin-yang logo"}
-      width={px * 2}
-      height={px * 2}
-      priority={priority}
-      sizes={`${px}px`}
-      className={cn("h-full w-full", bare ? "object-contain" : "object-cover object-center")}
-    />
-  );
 
   const inner = (
     <span className={cn("inline-flex items-center gap-3", className)}>
       <span
-        className={cn(
-          "relative inline-flex shrink-0 aspect-square items-center justify-center overflow-hidden rounded-full",
-          !bare &&
-            "bg-ink ring-1 ring-ink/40 shadow-[0_8px_30px_-10px_rgba(255,107,26,0.35),0_8px_30px_-10px_rgba(30,144,255,0.25)]",
-          box,
-        )}
+        className={cn("inline-flex shrink-0", box)}
         aria-hidden={showWordmark ? "true" : undefined}
       >
-        {image}
+        <Image
+          src="/logo.png"
+          alt={
+            showWordmark ? "" : "Insane Air AZ — fire and water yin-yang logo"
+          }
+          width={px * 2}
+          height={px * 2}
+          priority={priority}
+          sizes={`${px}px`}
+          className="h-full w-full object-contain"
+          style={LOGO_MASK_STYLE}
+        />
       </span>
       {showWordmark && (
         <span

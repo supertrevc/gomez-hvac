@@ -36,7 +36,8 @@ export const BUSINESS = {
     rocResidential: "147748",
   },
   certifications: ["NATE Certified", "Licensed & Bonded", "AZ ROC #290081"],
-  siteUrl: "https://insaneairaz.com",
+  // Vercel preview deploy — swap to the real domain once Adam picks one
+  siteUrl: "https://insane-air-az.vercel.app",
 } as const;
 
 export const SERVICE_AREAS = [

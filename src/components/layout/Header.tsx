@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { MobileMenu } from "./MobileMenu";
+import { LOGO_MASK_STYLE } from "@/components/ui/Logo";
 import { BUSINESS } from "@/lib/constants";
 
 const navLinks = [
@@ -25,7 +26,14 @@ export function Header() {
           className="flex items-center gap-3"
           aria-label="Insane Air AZ — home"
         >
-          <Image src="/logo.png" alt="" width={48} height={48} priority />
+          <Image
+            src="/logo.png"
+            alt=""
+            width={48}
+            height={48}
+            style={LOGO_MASK_STYLE}
+            priority
+          />
           <span className="font-display text-xl font-extrabold tracking-tight text-white">
             Insane Air <span className="text-fire-500">AZ</span>
           </span>
