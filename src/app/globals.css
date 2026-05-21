@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Keep clear of the fixed header when anchor-scrolling */
+    scroll-padding-top: 88px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-cream font-sans text-graphite antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-ink;
+  }
+
+  /* Skip-to-content link */
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-fire-600 focus:px-4 focus:py-2 focus:font-semibold focus:text-white focus:shadow-lg;
+  }
+
+  /* Selection */
+  ::selection {
+    @apply bg-fire-500/30 text-ink;
+  }
+
+  /* Focus rings */
+  :focus-visible {
+    @apply outline-none ring-2 ring-fire-500 ring-offset-2 ring-offset-cream;
+  }
+
+  /* Reduce motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Fire-to-water gradient divider line */
+  .fire-water-divider {
+    @apply h-[3px] w-full bg-fire-water-gradient;
+  }
+
+  /* Logo spotlight — circular dark frame that wraps the logo on any background */
+  .logo-spotlight {
+    @apply relative inline-flex aspect-square items-center justify-center overflow-hidden rounded-full bg-ink;
+  }
+
+  /* Particle layers (decorative, aria-hidden) */
+  .ember {
+    position: absolute;
+    bottom: -10vh;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #ffc53d 0%, #ff6b1a 60%, transparent 100%);
+    box-shadow: 0 0 6px rgba(255, 107, 26, 0.6);
+    pointer-events: none;
+  }
+
+  .droplet {
+    position: absolute;
+    top: -10vh;
+    width: 3px;
+    height: 8px;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    background: linear-gradient(180deg, rgba(79, 168, 255, 0.8) 0%, rgba(30, 144, 255, 0.6) 100%);
+    box-shadow: 0 0 4px rgba(30, 144, 255, 0.5);
+    pointer-events: none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  /* Container helper */
+  .container-tight {
+    @apply mx-auto max-w-7xl px-6;
+  }
+
+  .container-narrow {
+    @apply mx-auto max-w-4xl px-6;
+  }
+}
