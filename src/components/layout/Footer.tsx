@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, Facebook, Star } from "lucide-react";
 import { FireWaterDivider } from "@/components/ui/FireWaterDivider";
 import { BUSINESS, SERVICES } from "@/lib/constants";
 
@@ -21,22 +21,25 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div className="flex flex-col gap-5">
-            <div className="flex items-center gap-3">
-              <Image src="/logo.png" alt="" width={64} height={64} />
-              <span className="font-display text-xl font-extrabold leading-none tracking-tight text-white">
-                Insane Air <span className="text-fire-500">AZ</span>
-              </span>
+            <div className="flex items-center">
+              <Image
+                src="/Gomez-Heating-and-Air-Conditioning-LLC-Logo.png"
+                alt="Gomez Heating & Air Conditioning, LLC"
+                width={400}
+                height={150}
+                className="h-14 w-auto"
+              />
             </div>
             <p className="max-w-xs text-sm leading-relaxed text-on-dark-2">
-              Family-owned HVAC and refrigeration for the Greater Phoenix metro.
-              Honest diagnostics, commercial-grade parts, and a {BUSINESS.warrantyYears}-year warranty
-              on every install.
+              Family-owned HVAC for Central Texas — Niederwald, Kyle, Buda, San Marcos,
+              and South Austin. Honest diagnostics, fair pricing, and workmanship that
+              holds up. Serving the area since {BUSINESS.foundingYear}.
             </p>
             <address className="not-italic space-y-2 text-sm text-on-dark-2">
               <a
                 href={`tel:${BUSINESS.phoneRaw}`}
                 className="flex items-center gap-2 transition-colors hover:text-fire-yellow"
-                aria-label={`Call Insane Air AZ at ${BUSINESS.phone}`}
+                aria-label={`Call Gomez Heating & Air at ${BUSINESS.phone}`}
               >
                 <Phone className="h-4 w-4 text-fire-500" aria-hidden="true" />
                 <span className="font-semibold text-white">{BUSINESS.phone}</span>
@@ -48,15 +51,40 @@ export function Footer() {
                 <Mail className="h-4 w-4 text-water-500" aria-hidden="true" />
                 {BUSINESS.email}
               </a>
-              <div className="flex items-start gap-2">
+              <a
+                href={BUSINESS.social.googleMaps}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-2 transition-colors hover:text-fire-yellow"
+              >
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-fire-500" aria-hidden="true" />
                 <span>
                   {BUSINESS.address.street}
                   <br />
                   {BUSINESS.address.city}, {BUSINESS.address.region} {BUSINESS.address.postalCode}
                 </span>
-              </div>
+              </a>
             </address>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href={BUSINESS.social.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Gomez Heating & Air on Facebook"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-white transition-colors hover:bg-white/10 hover:text-fire-yellow"
+              >
+                <Facebook className="h-5 w-5" aria-hidden="true" />
+              </a>
+              <a
+                href={BUSINESS.social.googleReview}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-lg bg-white/5 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 hover:text-fire-yellow"
+              >
+                <Star className="h-4 w-4 text-fire-yellow" aria-hidden="true" />
+                Leave us a review
+              </a>
+            </div>
           </div>
 
           {/* Services */}
@@ -112,17 +140,17 @@ export function Footer() {
             </h2>
             <ul className="space-y-2 text-sm text-on-dark-2">
               <li>
-                <span className="font-semibold text-white">AZ ROC</span> #
-                {BUSINESS.licenses.rocDual} · #{BUSINESS.licenses.rocCommercial} · #
-                {BUSINESS.licenses.rocResidential}
+                <span className="font-semibold text-white">TX License</span>{" "}
+                {BUSINESS.license}
               </li>
-              <li>NATE Certified Technicians</li>
-              <li>Bonded & Insured</li>
+              <li>Licensed &amp; Insured</li>
+              <li>BBB Accredited · A Rating</li>
+              <li>HomeAdvisor Top Rated · Screened &amp; Approved</li>
               <li className="pt-3">
                 <span className="font-semibold text-fire-yellow">
-                  {BUSINESS.warrantyYears}-Year Warranty
+                  Free estimates
                 </span>{" "}
-                on installs
+                on installs &amp; ductwork · Financing available
               </li>
             </ul>
           </div>
@@ -130,8 +158,8 @@ export function Footer() {
 
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-on-dark-2 md:flex-row md:items-center">
           <p>
-            © {year} {BUSINESS.legalName}. Family-owned in {BUSINESS.address.city}, Arizona
-            since {BUSINESS.founded}.
+            © {year} {BUSINESS.legalName}. Family-owned in {BUSINESS.address.city},
+            Texas.
           </p>
           <ul className="flex flex-wrap items-center gap-x-6 gap-y-2">
             <li>

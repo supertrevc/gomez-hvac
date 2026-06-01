@@ -4,7 +4,6 @@ import {
   Phone,
   Snowflake,
   Flame,
-  Refrigerator,
   Wind,
   Wrench,
   Building2,
@@ -20,8 +19,8 @@ import { BUSINESS } from "@/lib/constants";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Insane Air AZ — Climatización en español para Phoenix",
-  description: `Empresa familiar de climatización y refrigeración en el área de Phoenix desde ${BUSINESS.founded}. Servicio honesto, garantía de ${BUSINESS.warrantyYears} años. Llame al ${BUSINESS.phone}.`,
+  title: "Gomez Heating & Air — Climatización en español en Central Texas",
+  description: `Empresa familiar de climatización en el centro de Texas — South Austin, Kyle, Buda y San Marcos. Sirviendo el área desde ${BUSINESS.foundingYear}. Servicio honesto, con licencia y asegurados. Llame al ${BUSINESS.phone}.`,
   alternates: {
     canonical: "/es",
     languages: { "en-US": "/", "es-US": "/es" },
@@ -32,37 +31,37 @@ const servicios = [
   {
     icon: Snowflake,
     title: "Reparación e instalación de aire acondicionado",
-    body: "Servicio el mismo día para hogares en Phoenix. Unidades dimensionadas correctamente para el clima de Arizona.",
+    body: "Servicio el mismo día para hogares en el centro de Texas. Unidades dimensionadas correctamente para nuestros veranos calurosos y húmedos.",
     accent: "water" as const,
   },
   {
-    icon: Building2,
-    title: "Climatización comercial",
-    body: "Para administradores de propiedades, HOAs y pequeñas empresas que necesitan mantener cómodos a sus inquilinos.",
-    accent: "water" as const,
-  },
-  {
-    icon: Refrigerator,
-    title: "Refrigeración comercial",
-    body: "Cuartos fríos, congeladores, máquinas de hielo. Servicio rápido para restaurantes y tiendas que no pueden parar.",
+    icon: Snowflake,
+    title: "Reemplazo de aire acondicionado",
+    body: "Cambiamos su unidad vieja por un sistema moderno y eficiente. Estimados gratis y financiamiento disponible.",
     accent: "water" as const,
   },
   {
     icon: Flame,
     title: "Calefacción y hornos",
-    body: "Bombas de calor, hornos a gas y sistemas duales. Sí, también hace frío en Phoenix.",
+    body: "Hornos a gas, bombas de calor y sistemas duales. Las heladas en Texas son reales — la tormenta de febrero de 2021 lo demostró.",
     accent: "fire" as const,
+  },
+  {
+    icon: Building2,
+    title: "Reparación de ductos",
+    body: "Ductos con fugas o colapsados reparados para mejor flujo de aire y menos puntos fríos en la casa.",
+    accent: "water" as const,
   },
   {
     icon: Wind,
     title: "Mini splits y sistemas sin ductos",
-    body: "Soluciones eficientes para garajes, casitas y habitaciones adicionales.",
+    body: "Soluciones eficientes para garajes, talleres y habitaciones adicionales.",
     accent: "fire" as const,
   },
   {
     icon: Wrench,
-    title: "Mantenimiento preventivo",
-    body: "Una afinación al año cuesta una fracción de lo que cuesta una emergencia en julio.",
+    title: "Servicio de emergencia 24/7",
+    body: "Cuando el aire o la calefacción fallan a la peor hora, contestamos — de día o de noche.",
     accent: "fire" as const,
   },
 ];
@@ -96,7 +95,7 @@ export default function EsPage() {
             </div>
             <div className="flex items-center gap-3">
               <p className="text-xs font-bold uppercase tracking-[0.25em] text-fire-yellow md:text-sm">
-                Empresa familiar desde {BUSINESS.founded}
+                Empresa familiar · desde {BUSINESS.foundingYear}
               </p>
               <Link
                 href="/"
@@ -108,14 +107,14 @@ export default function EsPage() {
             </div>
 
             <h1 className="max-w-4xl text-balance font-display text-5xl font-extrabold leading-[1.05] tracking-tight text-white md:text-7xl">
-              Cuando Phoenix llega a 115°, nosotros{" "}
+              Cuando agosto llega a 100° — o febrero se congela — nosotros{" "}
               <span className="text-fire-500">respondemos</span>.
             </h1>
 
             <p className="max-w-2xl text-pretty text-lg leading-relaxed text-on-dark-2 md:text-xl">
-              Climatización y refrigeración comercial para el área metropolitana de
-              Phoenix. Diagnósticos honestos, partes comerciales y garantía de{" "}
-              {BUSINESS.warrantyYears} años en cada instalación.
+              Climatización para el centro de Texas — South Austin, Kyle, Buda y San
+              Marcos. Empresa familiar con licencia y asegurados, diagnósticos honestos
+              y servicio de emergencia 24/7.
             </p>
 
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -134,7 +133,8 @@ export default function EsPage() {
             </div>
 
             <p className="text-sm text-on-dark-2">
-              {/* [PLACEHOLDER: confirm with Adam whether the team can handle Spanish-language calls. Remove this section if not.] */}
+              {/* TODO: confirm Spanish service with owner — the client's existing
+                  site has no Spanish content, so this claim is unverified. */}
               Atención en español disponible.
             </p>
           </div>
@@ -198,7 +198,7 @@ export default function EsPage() {
                 Cuéntanos qué necesitas.
               </h2>
               <p className="mt-4 text-base leading-relaxed text-graphite md:text-lg">
-                Llene el formulario y le devolveremos la llamada dentro de una hora hábil.
+                Llene el formulario y le devolveremos la llamada lo antes posible — normalmente el mismo día en horario laboral.
               </p>
             </div>
           </Reveal>

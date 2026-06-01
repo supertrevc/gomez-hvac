@@ -13,11 +13,11 @@ export function ServiceArea() {
               Where we work
             </p>
             <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-5xl">
-              Serving the entire Greater Phoenix metro.
+              Serving Niederwald and the Central Texas corridor.
             </h2>
             <p className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-graphite md:text-lg">
-              Headquartered in Glendale, dispatched anywhere in the Valley. If you can
-              see a saguaro from your window, we probably cover it.
+              Based in Niederwald, dispatched across Hays and Caldwell counties — from
+              Kyle and Buda down to San Marcos and Lockhart, and up into South Austin.
             </p>
           </div>
         </Reveal>

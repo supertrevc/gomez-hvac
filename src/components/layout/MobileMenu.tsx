@@ -68,11 +68,14 @@ export function MobileMenu({ navLinks }: MobileMenuProps) {
           className="fixed inset-0 z-[60] flex flex-col bg-ink text-white lg:hidden"
         >
           <div className="flex h-20 items-center justify-between border-b border-white/10 px-6">
-            <div className="flex items-center gap-3">
-              <Image src="/logo.png" alt="" width={40} height={40} />
-              <span className="font-display text-xl font-extrabold tracking-tight text-white">
-                Insane Air <span className="text-fire-500">AZ</span>
-              </span>
+            <div className="flex items-center">
+              <Image
+                src="/Gomez-Heating-and-Air-Conditioning-LLC-Logo.png"
+                alt="Gomez Heating & Air Conditioning, LLC"
+                width={400}
+                height={150}
+                className="h-10 w-auto"
+              />
             </div>
             <button
               ref={closeRef}
@@ -115,7 +118,7 @@ export function MobileMenu({ navLinks }: MobileMenuProps) {
                   track("cta_click_phone", { location: "mobile_menu" });
                   setOpen(false);
                 }}
-                aria-label={`Call Insane Air AZ at ${BUSINESS.phone}`}
+                aria-label={`Call Gomez Heating & Air at ${BUSINESS.phone}`}
               >
                 <Phone className="h-5 w-5" aria-hidden="true" />
                 Call {BUSINESS.phone}

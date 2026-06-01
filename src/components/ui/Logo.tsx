@@ -24,8 +24,9 @@ const sizeMap: Record<LogoSize, { box: string; px: number }> = {
 };
 
 /**
- * Insane Air AZ logo. The source PNG is a clean transparent-background
- * circular image, displayed directly at the requested size.
+ * Gomez Heating & Air logo. The source PNG is the full horizontal logo
+ * (icon + wordmark) on a SOLID BLACK background — only place it on dark
+ * surfaces (it's used on dark hero strips), never directly on white.
  */
 export function Logo({
   size = "md",
@@ -44,10 +45,8 @@ export function Logo({
         aria-hidden={showWordmark ? "true" : undefined}
       >
         <Image
-          src="/logo.png"
-          alt={
-            showWordmark ? "" : "Insane Air AZ — fire and water yin-yang logo"
-          }
+          src="/Gomez-Heating-and-Air-Conditioning-LLC-Logo.png"
+          alt={showWordmark ? "" : "Gomez Heating & Air Conditioning, LLC"}
           width={px * 2}
           height={px * 2}
           priority={priority}
@@ -62,7 +61,7 @@ export function Logo({
             wordmarkClassName,
           )}
         >
-          Insane Air <span className="text-fire-600">AZ</span>
+          Gomez Heating &amp; <span className="text-fire-600">Air</span>
         </span>
       )}
     </span>
@@ -72,7 +71,7 @@ export function Logo({
     return (
       <Link
         href="/"
-        aria-label="Insane Air AZ — home"
+        aria-label="Gomez Heating & Air — home"
         className="inline-flex items-center rounded-md"
       >
         {inner}

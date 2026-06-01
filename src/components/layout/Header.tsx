@@ -23,19 +23,20 @@ export function Header() {
         {/* Logo + Wordmark */}
         <a
           href="#top"
-          className="flex items-center gap-3"
-          aria-label="Insane Air AZ — home"
+          className="flex items-center"
+          aria-label="Gomez Heating & Air Conditioning, LLC — home"
         >
+          {/* Full horizontal logo already contains the wordmark — no separate
+              text element. Black-background PNG sits on the dark header, so it
+              blends rather than showing a black box. */}
           <Image
-            src="/logo.png"
-            alt=""
-            width={48}
-            height={48}
+            src="/Gomez-Heating-and-Air-Conditioning-LLC-Logo.png"
+            alt="Gomez Heating & Air Conditioning, LLC"
+            width={400}
+            height={150}
             priority
+            className="h-11 w-auto md:h-12"
           />
-          <span className="font-display text-xl font-extrabold tracking-tight text-white">
-            Insane Air <span className="text-fire-500">AZ</span>
-          </span>
         </a>
 
         {/* Desktop nav */}
@@ -55,7 +56,7 @@ export function Header() {
         <div className="hidden lg:flex items-center gap-6">
           <a
             href={`tel:${BUSINESS.phoneRaw}`}
-            aria-label={`Call Insane Air AZ at ${BUSINESS.phone}`}
+            aria-label={`Call Gomez Heating & Air at ${BUSINESS.phone}`}
             className="flex items-center gap-2 text-sm font-medium text-white hover:text-fire-400 transition-colors"
           >
             <Phone className="h-4 w-4 text-white" aria-hidden="true" />

@@ -12,14 +12,14 @@ export function Testimonials() {
               What customers say
             </p>
             <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-5xl">
-              Trusted by Phoenix homeowners and property managers since 2014.
+              Trusted by Central Texas homeowners and property managers.
             </h2>
           </div>
         </Reveal>
 
         <ul className="mt-14 grid grid-cols-1 gap-6 md:mt-16 md:grid-cols-3 md:gap-8">
           {TESTIMONIALS.map((t, i) => (
-            <Reveal key={t.author} delay={i * 0.08} as="li">
+            <Reveal key={i} delay={i * 0.08} as="li">
               <figure className="flex h-full flex-col rounded-2xl bg-white p-7 shadow-sm ring-1 ring-bone/60 md:p-8">
                 <Quote
                   className="h-7 w-7 text-fire-500"
@@ -47,8 +47,9 @@ export function Testimonials() {
         </ul>
 
         <p className="mt-8 text-center text-xs text-muted">
-          {/* [PLACEHOLDER: confirm with Adam he's okay using these public review quotes verbatim, otherwise replace with consented private reviews] */}
-          Reviews drawn from public sources (Yelp, BuildZoom). Names withheld for privacy.
+          {/* [REVIEWS-TBD]: the three cards above are placeholders. Replace with real,
+              consented customer reviews for Gomez Heating & Air before launch. */}
+          [REVIEWS-TBD] — add real customer reviews here.
         </p>
       </div>
     </section>

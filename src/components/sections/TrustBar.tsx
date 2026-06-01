@@ -11,19 +11,29 @@ interface Badge {
 
 export function TrustBar() {
   const badges: Badge[] = [
-    { icon: ShieldCheck, color: "text-fire-600", label: "NATE Certified" },
+    {
+      icon: ShieldCheck,
+      color: "text-fire-600",
+      label: "BBB Accredited",
+      sublabel: "A Rating",
+    },
     {
       icon: BadgeCheck,
       color: "text-water-600",
-      label: "AZ ROC Licensed",
-      sublabel: `#${BUSINESS.licenses.rocDual} · #${BUSINESS.licenses.rocCommercial} · #${BUSINESS.licenses.rocResidential}`,
+      label: "Licensed & Insured",
+      sublabel: `TX ${BUSINESS.license}`,
     },
-    { icon: Trophy, color: "text-fire-600", label: "Top 1% BuildZoom" },
-    { icon: Star, color: "text-water-600", label: "5★ Yelp Rated" },
+    {
+      icon: Trophy,
+      color: "text-fire-600",
+      label: "HomeAdvisor Top Rated",
+      sublabel: "Elite · Screened & Approved",
+    },
+    { icon: Star, color: "text-water-600", label: `Serving Since ${BUSINESS.foundingYear}` },
     {
       icon: Users,
       color: "text-fire-600",
-      label: `Family-Owned Since ${BUSINESS.founded}`,
+      label: "Family-Owned & Operated",
     },
   ];
 
@@ -34,11 +44,11 @@ export function TrustBar() {
     >
       <div className="container-tight">
         <ul className="flex flex-wrap items-center justify-center gap-x-8 gap-y-5 md:gap-x-10">
-          {badges.map((b) => {
+          {badges.map((b, i) => {
             const Icon = b.icon;
             return (
               <li
-                key={b.label}
+                key={i}
                 className="flex items-center gap-2.5 text-center text-sm md:text-left"
               >
                 <Icon className={cn("h-5 w-5 shrink-0", b.color)} aria-hidden="true" />

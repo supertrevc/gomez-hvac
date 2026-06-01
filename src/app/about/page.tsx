@@ -11,8 +11,8 @@ import { BUSINESS } from "@/lib/constants";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "About — Family-Owned HVAC in Glendale, AZ",
-  description: `Insane Air AZ has been Phoenix metro's family-owned HVAC and refrigeration company since ${BUSINESS.founded}. Founded by ${BUSINESS.owner}. NATE-certified, licensed, bonded.`,
+  title: "About — Family-Owned HVAC in Niederwald, TX",
+  description: `Gomez Heating & Air Conditioning is a family-owned Central Texas HVAC company owned and operated by ${BUSINESS.owner} and his sons, with ${BUSINESS.experience} of experience. Licensed & insured, BBB accredited.`,
   alternates: { canonical: "/about" },
 };
 
@@ -26,14 +26,14 @@ const values = [
   {
     icon: Hammer,
     color: "water" as const,
-    title: "Craftsmanship",
-    body: "Commercial-grade materials, code-compliant installs, every connection checked. We build it like it's our own home, because some of our installs are.",
+    title: "Excellence",
+    body: "Quality materials, code-compliant installs, every connection checked. We build it like it's our own home — and we've held that standard since 1997.",
   },
   {
     icon: Handshake,
     color: "fire" as const,
-    title: "Respect",
-    body: "Your home, your time, your wallet. We treat all three the way we'd want ours treated. Shoe covers on, mess cleaned up, garbage taken out.",
+    title: "Free Estimates",
+    body: "Free estimates on installations and ductwork. We'll look at the job, give you a straight quote, and let you decide — no pressure.",
   },
 ];
 
@@ -69,9 +69,8 @@ export default function AboutPage() {
             </span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-on-dark-2 md:text-xl">
-            Family-owned in {BUSINESS.address.city}, dispatched across the Valley.
-            HVAC and commercial refrigeration done the way we&apos;d want it done in
-            our own home.
+            Family-owned in {BUSINESS.address.city}, serving Central Texas. Heating and
+            cooling done the way we&apos;d want it done in our own home.
           </p>
         </div>
         <FireWaterDivider />
@@ -85,25 +84,24 @@ export default function AboutPage() {
               Our story
             </p>
             <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-4xl">
-              Founded by {BUSINESS.owner} in {BUSINESS.founded}.
+              Owned and operated by {BUSINESS.owner} and his sons.
             </h2>
             <div className="mt-8 space-y-5 text-pretty text-lg leading-relaxed text-graphite">
               <p>
-                {BUSINESS.owner} spent years working under bigger HVAC outfits
-                watching customers get sold equipment they didn&apos;t need and quoted
-                repairs that should have been warranty calls. In {BUSINESS.founded}{" "}
-                he started Insane Air AZ to do it the way he&apos;d want it done at his
-                own house.
+                {BUSINESS.owner} founded Gomez Heating &amp; Air Conditioning in{" "}
+                {BUSINESS.foundingYear} — {BUSINESS.experience} of hands-on HVAC
+                experience across the Central Texas and greater Austin area. He runs it
+                alongside his sons, doing the work the way it should be done — honest
+                diagnostics and the right-sized equipment for our climate, not a
+                one-size-fits-all sales pitch.
               </p>
               <p>
-                We&apos;re still family-owned and operated. Adam still pulls wrenches.
-                The phone goes to a person, not a call center. And every install we
-                touch carries a {BUSINESS.warrantyYears}-year warranty on parts and
-                workmanship — because if we&apos;re not willing to stand behind our
-                work for three years, we shouldn&apos;t be doing it.
+                The phone goes to a person, not a call center. {BUSINESS.owner} stays
+                involved on the job and keeps you informed start to finish, and the
+                pricing is fair. Our customers say it better than we can — same-day
+                response, reasonable prices, and total trust.
               </p>
               <p>
-                {/* [PLACEHOLDER: Adam's bio paragraph — personal note he wants on the page] */}
                 Outside the truck, we treat your home like our own — shoe covers
                 on, mess cleaned up, garbage taken out on the way out. The little
                 stuff matters.
@@ -113,23 +111,24 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Why Arizona */}
+      {/* Why Central Texas */}
       <section className="bg-white py-20 md:py-28">
         <div className="container-tight">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:items-center">
             <Reveal>
               <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-water-700 md:text-sm">
-                Why Arizona is different
+                Why Central Texas is different
               </p>
               <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-4xl">
-                Phoenix HVAC isn&apos;t the same as Seattle HVAC.
+                We build for 100° Augusts and February ice storms.
               </h2>
               <div className="mt-6 space-y-4 text-pretty text-base leading-relaxed text-graphite md:text-lg">
                 <p>
-                  Out here a system runs hard for months at a time in 110°+ heat,
-                  then gets pelted with monsoon dust, then handles a few hard
-                  freezes in January. That duty cycle wrecks units that were
-                  specced for moderate climates.
+                  Out here a system runs hard for months in humid, triple-digit
+                  heat, then has to turn around and carry the house through a hard
+                  freeze — the February 2021 ice storm knocked out the grid and
+                  proved how fast that swing can hit. That duty cycle wrecks units
+                  specced for milder climates.
                 </p>
                 <p>
                   We install commercial-grade equipment on residential jobs when
@@ -138,9 +137,9 @@ export default function AboutPage() {
                   up front and saves you a unit replacement five years from now.
                 </p>
                 <p>
-                  We don&apos;t guess at sizing. Every install starts with a Manual J
-                  load calc against your actual square footage, insulation, and
-                  window load — not a contractor&apos;s eyeball estimate.
+                  We don&apos;t guess at sizing. We size each install against your
+                  actual square footage, insulation, and window load — not a
+                  contractor&apos;s eyeball estimate.
                 </p>
               </div>
             </Reveal>
@@ -157,7 +156,7 @@ export default function AboutPage() {
                 <div className="absolute inset-0 flex items-center justify-center">
                   <Logo size="2xl" />
                 </div>
-                {/* IMAGE: Adam on a rooftop install in summer — replace before launch */}
+                {/* IMAGE: Gomez crew on a rooftop install — add a real photo before launch */}
               </div>
             </Reveal>
           </div>
@@ -178,31 +177,26 @@ export default function AboutPage() {
             </div>
           </Reveal>
 
-          <ul className="mt-12 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-3 md:gap-8">
+          {/* The client's site lists no individual team members or son names.
+              Two cards only — owner + family crew. Add named/photographed cards
+              for the sons once the client provides them. */}
+          <ul className="mt-12 grid grid-cols-1 gap-6 md:mt-14 md:grid-cols-2 md:gap-8">
             {[
               {
                 name: BUSINESS.owner,
-                role: "Owner & Lead Technician",
-                creds: "NATE Certified · 15+ years HVAC/R",
-                bio: "[PLACEHOLDER: Adam's short bio. Suggested: years in the trade, what got him into it, why he started the company.]",
-                initials: "AD",
+                role: "Owner & Founder",
+                creds: `Serving Central Texas since ${BUSINESS.foundingYear}`,
+                bio: "Adan founded Gomez Heating & Air Conditioning in 1997 and has spent nearly three decades doing hands-on HVAC work across the Central Texas and greater Austin area. He built the business on honesty, transparent pricing, and treating every home like his own — for both residential and commercial customers.",
+                initials: "AG",
                 color: "fire" as const,
               },
               {
-                name: "Jayson Lee Adair",
-                role: "[PLACEHOLDER: role — confirm with Adam]",
-                creds: "[PLACEHOLDER: certifications]",
-                bio: "[PLACEHOLDER: bio — Jayson is listed on the AZ ROC license. Confirm role and bio with Adam.]",
-                initials: "JA",
+                name: "Adan and his sons",
+                role: "A true family operation",
+                creds: "Family-owned & operated",
+                bio: "Gomez Heating & Air is run as a family business — Adan works alongside his sons on installs and service calls. Same crew, same standard, every job.",
+                initials: "G",
                 color: "water" as const,
-              },
-              {
-                name: "The rest of the crew",
-                role: "Technicians & Install Team",
-                creds: "All in-house. No subcontractors.",
-                bio: "[PLACEHOLDER: confirm other team members and bios with Adam. Replace this catch-all card with individual team member cards once names are confirmed.]",
-                initials: "TC",
-                color: "fire" as const,
               },
             ].map((member) => (
               <li
@@ -302,31 +296,29 @@ export default function AboutPage() {
                 </div>
                 <div className="flex-1">
                   <h3 className="font-display text-2xl font-bold text-ink md:text-3xl">
-                    Licensed, bonded, and certified.
+                    Licensed, insured, and accredited.
                   </h3>
                   <ul className="mt-4 grid grid-cols-1 gap-3 text-sm text-graphite md:grid-cols-2 md:text-base">
                     <li>
-                      <span className="font-semibold text-ink">AZ ROC</span>{" "}
-                      #{BUSINESS.licenses.rocDual} — Specialty Dual
+                      <span className="font-semibold text-ink">TX License</span>{" "}
+                      {BUSINESS.license}
+                    </li>
+                    <li>Fully licensed &amp; insured</li>
+                    <li>
+                      <span className="font-semibold text-ink">BBB Accredited</span>{" "}
+                      — A Rating
                     </li>
                     <li>
-                      <span className="font-semibold text-ink">AZ ROC</span>{" "}
-                      #{BUSINESS.licenses.rocCommercial} — Specialty Commercial
+                      <span className="font-semibold text-ink">HomeAdvisor</span>{" "}
+                      Top Rated · Screened &amp; Approved
                     </li>
                     <li>
-                      <span className="font-semibold text-ink">AZ ROC</span>{" "}
-                      #{BUSINESS.licenses.rocResidential} — Specialty Residential
+                      <span className="font-semibold text-ink">{BUSINESS.experience}</span>{" "}
+                      of HVAC experience
                     </li>
                     <li>
-                      <span className="font-semibold text-ink">NATE</span>{" "}
-                      Certified technicians
-                    </li>
-                    <li>Fully bonded &amp; insured</li>
-                    <li>
-                      <span className="font-semibold text-ink">
-                        {BUSINESS.warrantyYears}-year warranty
-                      </span>{" "}
-                      on installs
+                      <span className="font-semibold text-ink">Free estimates</span>{" "}
+                      on installations &amp; ductwork · financing available
                     </li>
                   </ul>
                 </div>

@@ -57,7 +57,7 @@ async function sendLead(payload: z.infer<typeof schema>) {
       Authorization: `Bearer ${RESEND_API_KEY}`,
     },
     body: JSON.stringify({
-      from: `Insane Air AZ <leads@${new URL(BUSINESS.siteUrl).hostname}>`,
+      from: `Gomez Heating & Air <leads@${new URL(BUSINESS.siteUrl).hostname}>`,
       to: [RECIPIENT],
       reply_to: payload.email || undefined,
       subject: `New lead — ${payload.service} — ${payload.name}`,

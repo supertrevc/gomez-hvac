@@ -28,8 +28,8 @@ export function FinalCTA() {
         </Reveal>
         <Reveal delay={0.06}>
           <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-on-dark-2 md:text-xl">
-            Family-owned, NATE-certified, {BUSINESS.warrantyYears}-year warranty.
-            Phoenix metro since {BUSINESS.founded}.
+            Family-owned, licensed &amp; insured, serving Central Texas — Kyle, Buda,
+            San Marcos, and South Austin.
           </p>
         </Reveal>
         <Reveal delay={0.12}>
@@ -39,7 +39,7 @@ export function FinalCTA() {
               variant="fire"
               size="xl"
               pulse
-              aria-label={`Call Insane Air AZ at ${BUSINESS.phone}`}
+              aria-label={`Call Gomez Heating & Air at ${BUSINESS.phone}`}
             >
               <Phone className="h-5 w-5" aria-hidden="true" />
               Call {BUSINESS.phone}

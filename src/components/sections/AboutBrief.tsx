@@ -18,7 +18,7 @@ export function AboutBrief() {
             <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-5xl">
               Family-owned.{" "}
               <span className="bg-fire-water-gradient bg-clip-text text-transparent">
-                Phoenix-built.
+                Central-Texas-built.
               </span>
             </h2>
             <p className="mt-4 font-display text-lg italic text-graphite md:text-xl">
@@ -29,17 +29,16 @@ export function AboutBrief() {
 
           <div className="space-y-5 text-pretty text-base leading-relaxed text-graphite md:text-lg lg:col-span-7">
             <p>
-              {BUSINESS.owner} spent years under bigger HVAC outfits watching customers
-              get sold equipment they didn&apos;t need and quoted repairs that should
-              have been warranty calls. In {BUSINESS.founded} he started Insane Air AZ
-              to do it the way he&apos;d want it done at his own house.
+              Gomez Heating &amp; Air Conditioning is a family business based in
+              Niederwald, owned and operated by {BUSINESS.owner} and his sons. With
+              {" "}{BUSINESS.experience} of HVAC experience, we do this work the way it
+              should be done — honest diagnostics and equipment built for our climate,
+              not a one-size-fits-all sales pitch.
             </p>
             <p>
-              We&apos;re still family-owned and operated. Adam still pulls wrenches.
-              The phone goes to a person, not a call center. And every install we touch
-              carries a {BUSINESS.warrantyYears}-year warranty on parts and workmanship —
-              because if we&apos;re not willing to stand behind our work for three
-              years, we shouldn&apos;t be doing it.
+              The phone goes to a person, not a call center. {BUSINESS.owner} stays
+              involved on the job, keeps you informed start to finish, and prices it
+              fair. That&apos;s the part our customers keep writing reviews about.
             </p>
             <p>
               Outside the truck, we treat your home like our own — shoe covers on, mess

@@ -20,9 +20,9 @@ import { cn } from "@/lib/utils";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Services — Phoenix HVAC, Heating & Commercial Refrigeration",
+  title: "Services — Central Texas AC Repair, Installation & Heating",
   description:
-    "Residential HVAC, commercial HVAC, commercial refrigeration, heating, mini splits, duct cleaning, and maintenance plans across the Phoenix metro.",
+    "AC repair, installation, and replacement; furnace and heating service; heat pumps, mini-splits, ductwork, thermostats, air purification, and 24/7 emergency HVAC across Central Texas.",
   alternates: { canonical: "/services" },
 };
 
@@ -35,9 +35,23 @@ const iconMap = {
   Wrench,
 };
 
-const coolingSlugs = ["residential-hvac", "commercial-hvac", "commercial-refrigeration"];
-const heatingSlugs = ["heating", "mini-splits"];
-const neutralSlugs = ["duct-cleaning", "maintenance"];
+const coolingSlugs = ["ac-repair", "ac-installation", "ac-replacement"];
+const heatingSlugs = [
+  "furnace-repair",
+  "furnace-installation",
+  "heating-replacement",
+  "heat-pump",
+  "emergency-hvac",
+];
+const neutralSlugs = [
+  "hvac-maintenance",
+  "ductwork-repair",
+  "thermostat-installation",
+  "mini-splits",
+  "air-purification",
+  "humidifier-dehumidifier",
+  "uv-sanitizer",
+];
 
 function ServiceBlock({
   slug,
@@ -147,15 +161,15 @@ export default function ServicesPage() {
             What we do
           </p>
           <h1 className="mt-4 max-w-4xl text-balance font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-white md:text-6xl">
-            HVAC, heating, and refrigeration —{" "}
+            Heating, cooling, and air quality —{" "}
             <span className="bg-fire-water-gradient bg-clip-text text-transparent">
-              cooling and heating done right.
+              done right.
             </span>
           </h1>
           <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-on-dark-2 md:text-xl">
-            Everything from a residential AC swap to a walk-in cooler install,
-            covered by NATE-certified techs and a {BUSINESS.warrantyYears}-year
-            warranty.
+            Everything from a same-day AC repair to a full system replacement,
+            handled by a licensed, insured family business with {BUSINESS.experience}
+            {" "}of experience. Free estimates on installs and ductwork.
           </p>
         </div>
         <FireWaterDivider />
@@ -166,10 +180,10 @@ export default function ServicesPage() {
         <div className="container-tight">
           <Reveal>
             <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-water-700 md:text-sm">
-              Cooling &amp; refrigeration
+              Air conditioning
             </p>
             <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-5xl">
-              When the temperature climbs, this is what we do.
+              When a humid 100° August hits, this is what we do.
             </h2>
           </Reveal>
           <div className="mt-12 flex flex-col gap-6 md:mt-14 md:gap-8">
@@ -204,10 +218,10 @@ export default function ServicesPage() {
         <div className="container-tight">
           <Reveal>
             <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-fire-700 md:text-sm">
-              Heating &amp; air
+              Heating &amp; emergencies
             </p>
             <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-5xl">
-              Yes, Phoenix gets cold. We&apos;ve got that too.
+              Central Texas freezes are real. We&apos;re ready for them.
             </h2>
           </Reveal>
           <div className="mt-12 flex flex-col gap-6 md:mt-14 md:gap-8">
@@ -224,7 +238,7 @@ export default function ServicesPage() {
           <Reveal>
             <div className="mx-auto max-w-3xl text-center">
               <p className="mb-4 text-xs font-bold uppercase tracking-[0.25em] text-fire-700 md:text-sm">
-                Why Insane Air
+                Why Gomez Heating &amp; Air
               </p>
               <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-5xl">
                 Family-owned beats franchise, every time.
@@ -235,19 +249,19 @@ export default function ServicesPage() {
             {[
               {
                 title: "No commissioned upsells",
-                body: "Our techs are paid hourly, not by what they convince you to buy. The recommendation is the truth, not a quota.",
+                body: "We diagnose the real problem and tell you straight. The recommendation is the truth, not a quota — you only pay for what you actually need.",
               },
               {
                 title: "Phone goes to a person",
-                body: "Not a national call center routing through five menus. Adam or someone on the crew, every time.",
+                body: "Not a national call center routing through five menus. Adan Gomez or someone on the crew, every time.",
               },
               {
-                title: "AZ-specific materials",
-                body: "Equipment specced for 110° summers and monsoon dust. Not the same SKU shipped to Seattle.",
+                title: "Built for Central Texas",
+                body: "Equipment sized for humid triple-digit summers and the hard freezes that hit in February 2021 — not a one-size-fits-all spec.",
               },
               {
-                title: "Three-year warranty",
-                body: "Most of our competitors give you 30 days on parts and 90 days on labor. We back installs for three years on both.",
+                title: "Free estimates & financing",
+                body: "Free estimates on installations and ductwork, with financing available through Wells Fargo so a new system doesn't have to be paid all at once.",
               },
             ].map((b) => (
               <Reveal key={b.title} as="article">

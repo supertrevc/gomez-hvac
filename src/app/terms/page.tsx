@@ -61,13 +61,15 @@ export default function TermsPage() {
             </section>
 
             <section>
-              <h2 className="font-display text-2xl font-bold text-ink">Warranty</h2>
+              <h2 className="font-display text-2xl font-bold text-ink">
+                Estimates &amp; pricing
+              </h2>
               <p className="mt-3">
-                Our {BUSINESS.warrantyYears}-year warranty applies to installations
-                performed by {BUSINESS.legalName} on parts and workmanship, subject to the
-                specific terms documented on your invoice and work order. The warranty
-                does not cover damage from misuse, modification by third parties, or
-                normal wear on consumables (filters, etc.).
+                Estimates on installations and ductwork are provided free of charge.
+                Any warranty or guarantee on a specific job is governed solely by the
+                written invoice or work order for that job; nothing on this Site should
+                be read as an advertised warranty. Equipment may also carry a separate
+                manufacturer&apos;s warranty per the manufacturer&apos;s terms.
               </p>
             </section>
 
@@ -76,7 +78,7 @@ export default function TermsPage() {
                 Limitation of liability
               </h2>
               <p className="mt-3">
-                To the maximum extent permitted by Arizona law, our liability for any
+                To the maximum extent permitted by Texas law, our liability for any
                 claim arising out of Site use is limited to the amount you paid (if any)
                 for the specific service at issue.
               </p>
@@ -85,9 +87,9 @@ export default function TermsPage() {
             <section>
               <h2 className="font-display text-2xl font-bold text-ink">Trademarks</h2>
               <p className="mt-3">
-                &ldquo;Insane Air AZ&rdquo; and the fire-and-water logo are marks of{" "}
-                {BUSINESS.legalName}. Other names referenced on this Site are property of
-                their respective owners.
+                &ldquo;Gomez Heating &amp; Air Conditioning&rdquo; and the company logo
+                are marks of {BUSINESS.legalName}. Other names referenced on this Site
+                are property of their respective owners.
               </p>
             </section>
 
@@ -96,9 +98,9 @@ export default function TermsPage() {
                 Governing law &amp; venue
               </h2>
               <p className="mt-3">
-                These terms are governed by the laws of the State of Arizona, without
+                These terms are governed by the laws of the State of Texas, without
                 regard to conflict-of-laws principles. Venue for any dispute lies
-                exclusively in Maricopa County, Arizona.
+                exclusively in Hays County, Texas.
               </p>
             </section>
 

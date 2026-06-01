@@ -47,12 +47,12 @@ export function Services() {
               What we do
             </p>
             <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-5xl">
-              Cooling, heating, and refrigeration — done right.
+              Cooling, heating, and air quality — done right.
             </h2>
             <p className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-graphite md:text-lg">
-              Residential, commercial, and refrigeration service across the Greater
-              Phoenix metro. Every job backed by NATE-certified techs and our 3-year
-              warranty.
+              Residential, commercial, and refrigeration service across Central Texas —
+              the Kyle, Buda, San Marcos, and South Austin area. Every job backed by
+              licensed, insured technicians.
             </p>
           </div>
         </Reveal>

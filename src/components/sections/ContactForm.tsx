@@ -35,13 +35,14 @@ type FormData = z.infer<typeof schema>;
 const SERVICE_OPTIONS = [
   { value: "", label: "Select a service…" },
   { value: "ac-repair", label: "AC Repair" },
-  { value: "ac-install", label: "AC Install / Replacement" },
+  { value: "ac-install", label: "AC Installation / Replacement" },
   { value: "heating", label: "Heating / Furnace" },
-  { value: "commercial-hvac", label: "Commercial HVAC" },
-  { value: "refrigeration", label: "Commercial Refrigeration" },
-  { value: "mini-split", label: "Mini Split / Ductless" },
-  { value: "duct-cleaning", label: "Duct Cleaning / Air Quality" },
+  { value: "heat-pump", label: "Heat Pump" },
+  { value: "mini-split", label: "Ductless Mini-Split" },
+  { value: "ductwork", label: "Ductwork Repair" },
+  { value: "air-quality", label: "Air Quality (purification / UV / humidifier)" },
   { value: "maintenance", label: "Tune-Up / Maintenance" },
+  { value: "emergency", label: "24/7 Emergency" },
   { value: "other", label: "Something else" },
 ];
 
@@ -93,9 +94,8 @@ export function ContactForm() {
           Thanks — we&apos;ve got it.
         </h3>
         <p className="mt-3 text-graphite">
-          {/* [PLACEHOLDER: confirm callback window with Adam] */}
-          We&apos;ll call you back within one business hour during normal hours.
-          Need it sooner?
+          We&apos;ll call you back as soon as we can — usually the same day during
+          normal hours. Need it sooner?
         </p>
         <a
           href={`tel:${BUSINESS.phoneRaw}`}

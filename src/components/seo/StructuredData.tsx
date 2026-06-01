@@ -12,13 +12,13 @@ export function LocalBusinessJsonLd() {
     name: BUSINESS.legalName,
     alternateName: BUSINESS.shortName,
     description:
-      "Family-owned HVAC and commercial refrigeration in the Greater Phoenix metro. NATE-certified, licensed, and bonded with a 3-year warranty on installs.",
-    image: `${BUSINESS.siteUrl}/logo.png`,
-    logo: `${BUSINESS.siteUrl}/logo.png`,
+      "Family-owned HVAC and commercial refrigeration serving Central Texas — Niederwald, Kyle, Buda, San Marcos, and South Austin. Licensed and insured (TX TACLB00107677E).",
+    image: `${BUSINESS.siteUrl}/Gomez-Heating-and-Air-Conditioning-LLC-Logo.png`,
+    logo: `${BUSINESS.siteUrl}/Gomez-Heating-and-Air-Conditioning-LLC-Logo.png`,
     url: BUSINESS.siteUrl,
     telephone: BUSINESS.phoneRaw,
     email: BUSINESS.email,
-    foundingDate: String(BUSINESS.founded),
+    foundingDate: String(BUSINESS.foundingYear),
     priceRange: "$$",
     address: {
       "@type": "PostalAddress",
@@ -36,7 +36,7 @@ export function LocalBusinessJsonLd() {
     areaServed: SERVICE_AREAS.map((city) => ({
       "@type": "City",
       name: city,
-      containedInPlace: { "@type": "State", name: "Arizona" },
+      containedInPlace: { "@type": "State", name: "Texas" },
     })),
     openingHoursSpecification: [
       {
@@ -48,31 +48,17 @@ export function LocalBusinessJsonLd() {
           "Thursday",
           "Friday",
           "Saturday",
+          "Sunday",
         ],
         opens: "07:00",
-        closes: "19:00",
+        closes: "20:00",
       },
     ],
     hasCredential: [
       {
         "@type": "EducationalOccupationalCredential",
-        credentialCategory: "Certification",
-        name: "NATE Certified",
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
         credentialCategory: "License",
-        name: `Arizona ROC ${BUSINESS.licenses.rocDual}`,
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        credentialCategory: "License",
-        name: `Arizona ROC ${BUSINESS.licenses.rocCommercial}`,
-      },
-      {
-        "@type": "EducationalOccupationalCredential",
-        credentialCategory: "License",
-        name: `Arizona ROC ${BUSINESS.licenses.rocResidential}`,
+        name: `Texas HVAC License ${BUSINESS.license}`,
       },
     ],
     hasOfferCatalog: {

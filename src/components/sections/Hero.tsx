@@ -61,8 +61,8 @@ export function Hero() {
         {/* Left column: logo (desktop only) */}
         <div className="relative hidden h-[260px] w-[260px] md:block">
           <Image
-            src="/logo.png"
-            alt="Insane Air AZ — fire and water yin-yang logo"
+            src="/Gomez-Heating-and-Air-Conditioning-LLC-Logo.png"
+            alt="Gomez Heating & Air Conditioning, LLC"
             fill
             priority
             sizes="260px"
@@ -73,18 +73,19 @@ export function Hero() {
         {/* Right column: text content */}
         <div className="flex flex-col gap-6">
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-fire-yellow md:text-sm">
-            Phoenix Metro HVAC &amp; Refrigeration — Family-Owned Since {BUSINESS.founded}
+            Central Texas HVAC &amp; Refrigeration — Family-Owned, Niederwald-Based
           </p>
 
           <h1 className="max-w-4xl text-balance font-display text-5xl font-extrabold leading-[1.05] tracking-tight text-white md:text-6xl lg:text-7xl">
-            When the Valley hits 115°, we&apos;re the{" "}
+            When August hits 100° — or February freezes over — we&apos;re the{" "}
             <span className="text-fire-500">call</span> you make.
           </h1>
 
           <p className="max-w-2xl text-pretty text-lg leading-relaxed text-on-dark-2 md:text-xl">
-            Family-owned, NATE-certified HVAC and commercial refrigeration built for the
-            Arizona climate. Honest diagnostics, commercial-grade parts, and a{" "}
-            {BUSINESS.warrantyYears}-year warranty on every install.
+            Family-owned HVAC and commercial refrigeration built for Central Texas —
+            brutal humid triple-digit summers and the hard winter freezes that froze the
+            state in February 2021. Honest diagnostics, commercial-grade parts, and
+            workmanship that holds up.
           </p>
 
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -95,7 +96,7 @@ export function Hero() {
               href={`tel:${BUSINESS.phoneRaw}`}
               variant="water-outline-dark"
               size="xl"
-              aria-label={`Call Insane Air AZ at ${BUSINESS.phone}`}
+              aria-label={`Call Gomez Heating & Air at ${BUSINESS.phone}`}
             >
               <Phone className="h-5 w-5" aria-hidden="true" />
               Call {BUSINESS.phone}
@@ -103,8 +104,7 @@ export function Hero() {
           </div>
 
           <p className="text-xs text-on-dark-2 md:text-sm">
-            NATE Certified · Licensed &amp; Bonded · {BUSINESS.warrantyYears}-Year
-            Warranty · Top 1% on BuildZoom
+            Licensed &amp; Insured · TX License {BUSINESS.license} · Family-Owned
           </p>
         </div>
       </div>

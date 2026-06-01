@@ -11,7 +11,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title: "Contact — Call or Request a Quote",
-  description: `Reach Insane Air AZ at ${BUSINESS.phone}. Family-owned HVAC and refrigeration in the Greater Phoenix metro. Request a free quote online or call directly.`,
+  description: `Reach Gomez Heating & Air at ${BUSINESS.phone}. Family-owned HVAC serving Central Texas — South Austin, Kyle, Buda, and San Marcos. Request a free quote online or call directly.`,
   alternates: { canonical: "/contact" },
 };
 
@@ -84,8 +84,8 @@ export default function ContactPage() {
                   Request a free quote
                 </h2>
                 <p className="mt-3 text-base leading-relaxed text-graphite md:text-lg">
-                  Tell us what&apos;s going on and we&apos;ll call you back within one
-                  business hour during normal hours.
+                  Tell us what&apos;s going on and we&apos;ll call you back as soon as we
+                  can — usually the same day during normal hours.
                 </p>
               </Reveal>
               <Reveal delay={0.05}>
@@ -210,7 +210,7 @@ export default function ContactPage() {
           <Reveal delay={0.08}>
             <div className="mx-auto mt-10 max-w-5xl overflow-hidden rounded-3xl shadow-sm ring-1 ring-bone">
               <iframe
-                title={`Map of Insane Air AZ — ${BUSINESS.address.street}, ${BUSINESS.address.city}`}
+                title={`Map of Gomez Heating & Air — ${BUSINESS.address.street}, ${BUSINESS.address.city}`}
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(
                   `${BUSINESS.address.street}, ${BUSINESS.address.city}, ${BUSINESS.address.region} ${BUSINESS.address.postalCode}`,
                 )}&t=&z=12&ie=UTF8&iwloc=&output=embed`}

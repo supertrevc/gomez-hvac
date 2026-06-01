@@ -10,26 +10,33 @@ import { SERVICE_AREAS, BUSINESS } from "@/lib/constants";
 export const dynamic = "force-static";
 
 export const metadata: Metadata = {
-  title: "Service Area — Greater Phoenix HVAC & Refrigeration",
+  title: "Service Area — Central Texas HVAC | South Austin to San Marcos",
   description:
-    "Insane Air AZ serves the entire Greater Phoenix metro: Phoenix, Glendale, Peoria, Surprise, Sun City, Scottsdale, Tempe, Mesa, Chandler, and more.",
+    "Gomez Heating & Air serves Central Texas from our Niederwald base: Buda, Kyle, San Marcos, Austin, Pflugerville, Bastrop, Round Rock, Lockhart, New Braunfels, Dripping Springs, and more.",
   alternates: { canonical: "/service-area" },
 };
 
 const cityNotes: Record<string, string> = {
-  Phoenix: "Our biggest service zone. Same-day dispatch in most neighborhoods.",
-  Glendale: "Our home base. Fastest response in the Valley.",
-  Peoria: "Quick run up the 101.",
-  Surprise: "Including Sun City Grand and the west-side communities.",
-  "Sun City": "Active-adult community HVAC and refrigeration.",
-  Scottsdale: "From Old Town to North Scottsdale.",
-  Tempe: "ASU corridor and surrounding neighborhoods.",
-  Mesa: "Including Las Sendas, Red Mountain, and downtown Mesa.",
-  Chandler: "South-east valley including Ocotillo and Sun Lakes.",
-  Avondale: "West-side commercial and residential.",
-  Goodyear: "Including Estrella Mountain Ranch and PebbleCreek.",
-  "Litchfield Park": "Including The Wigwam and surrounding neighborhoods.",
-  Buckeye: "Verrado, Festival Ranch, and the far west valley.",
+  Niederwald: "Our home base. Fastest response in the area.",
+  Buda: "Quick run up I-35 — residential and light commercial.",
+  Kyle: "Same-day dispatch across most neighborhoods.",
+  "San Marcos": "From the river district to the outlying subdivisions.",
+  Pflugerville: "North-side homes and small businesses.",
+  Bastrop: "East toward the Colorado River and SH-71.",
+  Austin: "South Austin and the surrounding metro.",
+  "Round Rock": "North-metro residential service.",
+  "Cedar Park": "Northwest metro homes and additions.",
+  Georgetown: "North end of the metro — full HVAC service.",
+  Dale: "Rural Caldwell County — we still come to you.",
+  Manchaca: "South Austin / Manchaca corridor.",
+  Lockhart: "Caldwell County seat and surrounding area.",
+  "New Braunfels": "South along I-35 toward the Hill Country.",
+  "Dripping Springs": "Hill Country homes west of Austin.",
+  "Cedar Creek": "Bastrop County between Austin and Bastrop.",
+  "Bee Cave": "West-side Hill Country communities.",
+  Martindale: "Small-town service near San Marcos.",
+  Luling: "Southeast Caldwell County.",
+  Elgin: "Northeast of Austin in Bastrop County.",
 };
 
 export default function ServiceAreaPage() {
@@ -58,14 +65,15 @@ export default function ServiceAreaPage() {
             Where we work
           </p>
           <h1 className="mt-4 max-w-4xl text-balance font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-white md:text-6xl">
-            Serving the entire{" "}
+            Serving{" "}
             <span className="bg-fire-water-gradient bg-clip-text text-transparent">
-              Greater Phoenix metro.
+              Central Texas.
             </span>
           </h1>
           <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-on-dark-2 md:text-xl">
-            Headquartered in {BUSINESS.address.city}, dispatched anywhere in the Valley.
-            From a residential AC swap in Mesa to a walk-in cooler in Buckeye, we cover it.
+            Headquartered in {BUSINESS.address.city}, dispatched across Hays, Caldwell,
+            Travis, and Bastrop counties. From a same-day AC repair in Kyle to a full
+            system replacement in South Austin, we cover it.
           </p>
         </div>
         <FireWaterDivider />
@@ -80,11 +88,11 @@ export default function ServiceAreaPage() {
                 Cities we serve
               </p>
               <h2 className="text-balance font-display text-3xl font-bold tracking-tight text-ink md:text-5xl">
-                The whole Valley, end to end.
+                Central Texas, end to end.
               </h2>
               <p className="mx-auto mt-6 max-w-2xl text-pretty text-base leading-relaxed text-graphite md:text-lg">
-                If you can see a saguaro from your window, we probably cover it. Don&apos;t see
-                your city? Call — chances are we still can.
+                From South Austin down to San Marcos and out into the Hill Country.
+                Don&apos;t see your town? Call — chances are we still cover you.
               </p>
             </div>
           </Reveal>
@@ -129,7 +137,7 @@ export default function ServiceAreaPage() {
           <Reveal delay={0.08}>
             <div className="mx-auto mt-10 max-w-5xl overflow-hidden rounded-3xl ring-1 ring-bone shadow-sm">
               <iframe
-                title={`Map of ${BUSINESS.address.city}, AZ service area`}
+                title={`Map of ${BUSINESS.address.city}, TX service area`}
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(
                   `${BUSINESS.address.street}, ${BUSINESS.address.city}, ${BUSINESS.address.region} ${BUSINESS.address.postalCode}`,
                 )}&t=&z=10&ie=UTF8&iwloc=&output=embed`}
