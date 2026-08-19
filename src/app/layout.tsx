@@ -7,6 +7,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { LocalBusinessJsonLd } from "@/components/seo/StructuredData";
 import { BUSINESS } from "@/lib/constants";
+import { IS_INDEXABLE } from "@/lib/search-visibility.mjs";
 import { GA_MEASUREMENT_ID } from "@/lib/analytics";
 
 const inter = Inter({
@@ -63,16 +64,37 @@ export const metadata: Metadata = {
     title: `${BUSINESS.shortName} — Central Texas HVAC`,
     description: `Family-owned HVAC for Central Texas — South Austin, Kyle, Buda, San Marcos, and the surrounding area.`,
   },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
-  },
+  /**
+   * Inherited by every route that does not set its own `robots`.
+   *
+   * Driven by SITE_SEARCH_VISIBILITY (src/lib/search-visibility.mjs) and
+   * noindex by default: this is a prospect concept, and it must not turn up in
+   * Google until the client buys the site and we launch it deliberately. The
+   * matching X-Robots-Tag header is set in the Next config.
+   */
+  robots: IS_INDEXABLE
+    ? {
+        index: true,
+        follow: true,
+        googleBot: {
+          index: true,
+          follow: true,
+          "max-image-preview": "large",
+          "max-snippet": -1,
+        },
+      }
+    : {
+        index: false,
+        follow: false,
+        noarchive: true,
+        noimageindex: true,
+        googleBot: {
+          index: false,
+          follow: false,
+          noarchive: true,
+          noimageindex: true,
+        },
+      },
   alternates: {
     canonical: "/",
     languages: {

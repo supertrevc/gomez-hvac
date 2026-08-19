@@ -1,3 +1,5 @@
+import { ROBOTS_TAG } from "./src/lib/search-visibility.mjs";
+
 const securityHeaders = [
   {
     key: "Strict-Transport-Security",
@@ -24,6 +26,18 @@ const securityHeaders = [
   },
 ];
 
+
+/**
+ * Sent on every response while this is a private prospect demo — see
+ * src/lib/search-visibility.mjs. The <meta name="robots"> tag in the root
+ * layout only covers rendered HTML; this covers the rest of the origin (API
+ * routes, sitemap.xml, optimized images, anything in /public).
+ * Empty once SITE_SEARCH_VISIBILITY=public.
+ */
+const robotsHeaders = ROBOTS_TAG
+  ? [{ key: "X-Robots-Tag", value: ROBOTS_TAG }]
+  : [];
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
@@ -37,7 +51,7 @@ const nextConfig = {
     return [
       {
         source: "/(.*)",
-        headers: securityHeaders,
+        headers: [...securityHeaders, ...robotsHeaders],
       },
     ];
   },
